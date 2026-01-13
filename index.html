@@ -40,6 +40,19 @@
     <a href="https://t.me/Online_Bozor_Khorog_bot" class="btn-post">📢 Подать объявление</a>
 
     <script>
+        <button onclick="sendOrder()" style="display: block; width: 90%; background: #ff5a5f; color: white; text-align: center; padding: 15px; margin: 20px auto; border: none; border-radius: 12px; font-weight: bold; font-size: 16px; cursor: pointer;">
+    📢 Подать объявление
+</button>
+
+<script>
+    const tg = window.Telegram.WebApp;
+
+    function sendOrder() {
+        // Это закроет приложение и отправит команду боту
+        tg.sendData("Хочу подать объявление"); 
+        tg.close();
+    }
+</script>
         const tg = window.Telegram.WebApp;
         tg.expand(); // Расширить на весь экран
     </script>
